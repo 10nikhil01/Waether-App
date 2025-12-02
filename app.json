@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "firstnativeapp",
+    "name": "Weather",
     "slug": "firstnativeapp",
     "version": "1.0.0",
     "orientation": "default",
@@ -21,10 +21,16 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.nikhildishu.firstnativeapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "010c70a0-595d-450b-8c0c-f1cb2d2e5cd1"
+      }
     }
   }
 }
